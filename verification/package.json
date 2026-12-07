@@ -1,0 +1,10 @@
+{
+  "name": "staffdesk-verification",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test journey.test.mjs" },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^10.2.0",
+    "playwright-core": "^1.62.1"
+  }
+}
