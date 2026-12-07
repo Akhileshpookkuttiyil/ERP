@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "<RENDER_BACKEND_URL>/api/:path*"
+      "destination": "https://staffdesk-server.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",
